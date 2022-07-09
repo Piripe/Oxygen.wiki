@@ -94,7 +94,7 @@ Open Oxygen and select your `.skin.zip` file.
 Now that you have a working skin, you need to integrate your Steam skin.
 
 ## Copy the Steam skin
-First copy the different files and folders of your Steam skin in the root folder of your Oxygen skin.
+First, copy the different files and folders of your Steam skin in the root folder of your Oxygen skin.
 
 ## Understand the exporter
 Before modifying your skin files, you need to understand how work the exporter.
