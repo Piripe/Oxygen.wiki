@@ -2,9 +2,16 @@
 Welcome to the documentation of Oxygen.<br/>
 Here you will see how to create a new Oxygen skin.
 
+> ⚠️ The documentation is 10% complete.
+
 ## Guide
 
-[Getting started with skin development.]()
+[Adaptation from Steam to Oxygen skin](https://github.com/Piripe/Oxygen/wiki/Adaptation-from-Steam-to-Oxygen-skin)
+
+## CLI & Dev commands
+
+[Launch args (CLI)]()<br/>
+[Dev mode]()
 
 ## References
 
