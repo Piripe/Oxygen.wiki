@@ -2,7 +2,7 @@
 Welcome to the documentation of Oxygen.<br/>
 Here you will see how to create a new Oxygen skin.
 
-> ⚠️ The documentation is 10% complete.
+> ⚠️ The documentation is 20% complete.
 
 ## Guide
 
@@ -10,7 +10,7 @@ Here you will see how to create a new Oxygen skin.
 
 ## CLI & Dev commands
 
-[Launch args (CLI)]()<br/>
+[Launch args (CLI)](https://github.com/Piripe/Oxygen/wiki/Launch-args-(CLI))<br/>
 [Dev mode]()
 
 ## References
