@@ -2,7 +2,7 @@
 Welcome to the documentation of Oxygen.<br/>
 Here you will see how to create a new Oxygen skin.
 
-> ⚠️ The documentation is 30% complete.
+> ⚠️ The documentation is 40% complete.
 
 ## Guide
 
@@ -17,7 +17,7 @@ Here you will see how to create a new Oxygen skin.
 
 ### Static Files
 
-[infos.xml]()<br/>
+[infos.xml](https://github.com/Piripe/Oxygen/wiki/infos.xml)<br/>
 [settings.xml]()<br/>
 [vars.xml]()<br/>
 [oxygen/oxygen.js]()
