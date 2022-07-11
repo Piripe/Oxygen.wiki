@@ -21,7 +21,7 @@ Exemple `infos.xml` file:
     <thumbnail>https://exemple.com/thumbnail.png</thumbnail>
 </infos>
 ```
-If you want more infos about this file, go to the [infos.xml]() page.
+If you want more infos about this file, go to the [infos.xml](https://github.com/Piripe/Oxygen/wiki/infos.xml) page.
 
 ### `settings.xml`
 
