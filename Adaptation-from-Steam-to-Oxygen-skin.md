@@ -51,7 +51,7 @@ Exemple `settings.xml` file:
     </script>
 </settings>
 ```
-If you want more infos about this file, go to the [settings.xml]() page.
+If you want more infos about this file, go to the [settings.xml](https://github.com/Piripe/Oxygen/wiki/settings.xml) page.
 
 ### `vars.xml`
 
