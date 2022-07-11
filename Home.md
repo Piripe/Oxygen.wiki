@@ -22,7 +22,7 @@ Here you will see how to create a new Oxygen skin.
 [vars.xml]()<br/>
 [oxygen/oxygen.js]()
 
-### Code Files
+### Dynamic Files
 
 [Image Generation file (\*.tga.xml)]()<br/>
 [Javascript file (\*.js)]()<br/>
