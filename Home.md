@@ -2,7 +2,7 @@
 Welcome to the documentation of Oxygen.<br/>
 Here you will see how to create a new Oxygen skin.
 
-> ⚠️ The documentation is 60% complete.
+> ⚠️ The documentation is 70% complete.
 
 ## Guide
 
@@ -20,7 +20,7 @@ Here you will see how to create a new Oxygen skin.
 [infos.xml](infos.xml)<br/>
 [settings.xml](settings.xml)<br/>
 [vars.xml](vars.xml)<br/>
-[oxygen/oxygen.js]()
+[oxygen/oxygen.js](oxygen\oxygen.js)
 
 ### Dynamic Files
 
