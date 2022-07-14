@@ -24,6 +24,6 @@ Here you will see how to create a new Oxygen skin.
 
 ### Dynamic Files
 
-[Image Generation file (\*.tga.xml)]()<br/>
+[Image Generation file (\*.tga.xml)](Image-Generation-file-(*.tga.xml))<br/>
 [Javascript file (\*.js)]()<br/>
 [VGUI file (\*.layout|\*.menu|\*.res|\*.styles)]()
