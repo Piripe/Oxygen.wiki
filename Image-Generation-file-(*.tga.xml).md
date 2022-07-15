@@ -1,4 +1,4 @@
-# What is this file?
+# What are these files?
 These files are used by Oxygen to generate images while exporting.<br/>
 
 
