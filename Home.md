@@ -2,7 +2,8 @@
 Welcome to the documentation of Oxygen.<br/>
 Here you will see how to create a new Oxygen skin.
 
-> ⚠️ The documentation is 70% complete.
+> ⚠️ The documentation is 70% complete.<br/>
+> ⚠️ The documentation will soon be moved.
 
 ## Guide
 
